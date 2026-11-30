@@ -164,7 +164,7 @@ function main() {
   const hasta = AHORA + 24 * H;
   const salida = new Map();
   const resumen = { generado: new Date(AHORA).toISOString(), gatotvOffset: GATOTV_OFFSET, corrimientoGatotvMin: corrimiento / 60e3,
-    canales: {}, porFuente: {}, arrastrados: [], vacios: [] };
+    canales: {}, porFuente: {}, arrastrados: [], rellenados: [], vacios: [] };
   for (const [sid, ids] of Object.entries(mapa)) {
     const candidatos = ids
       .filter((id) => crudo.has(id))
@@ -180,6 +180,22 @@ function main() {
       if (prev) { elegido = { ...prev, min: cubreMin(prev.lista, desde, hasta) }; origen = 'anterior'; }
     }
     if (!elegido) { resumen.vacios.push(sid); continue; }
+    // 6) hueco al comienzo: la fuente de hoy arranca DESPUÉS de ahora (mi.tv y gatotv bajados
+    //    entre las 7 p. m. y la medianoche de Colombia traen el día UTC, que ya es mañana).
+    //    Se rellena con lo que la guía anterior traía para ese canal hasta donde arranca la nueva.
+    const arranque = elegido.lista.length ? elegido.lista[0].start : Infinity;
+    if (origen === 'hoy' && arranque > desde) {
+      const relleno = ids
+        .map((id) => recortar(anterior.get(id) || [])
+          .filter((p) => p.start < arranque)
+          .map((p) => ({ ...p, stop: Math.min(p.stop, arranque) })))
+        .find((l) => l.some((p) => p.stop > desde));
+      if (relleno) {
+        const lista = [...relleno, ...elegido.lista];
+        elegido = { ...elegido, lista, min: cubreMin(lista, desde, hasta) };
+        resumen.rellenados.push(sid);
+      }
+    }
     salida.set(elegido.id, elegido.lista);
     const fuente = sitio.get(elegido.id) || '?';
     resumen.canales[sid] = { id: elegido.id, origen, horas24: Math.round(elegido.min / 6) / 10, programas: elegido.lista.length,
@@ -206,6 +222,7 @@ function main() {
   const con = Object.keys(resumen.canales).length;
   console.log(`gatotv: utcOffset ${GATOTV_OFFSET ?? '?'} → corrimiento ${corrimiento / H} h en ${corregidos} programas`);
   console.log(`canales con guía: ${con}/${total} (arrastrados de ayer: ${resumen.arrastrados.length})`);
+  console.log(`rellenados al comienzo con la guía anterior: ${resumen.rellenados.length} (${resumen.rellenados.join(', ')})`);
   console.log(`por fuente: ${JSON.stringify(resumen.porFuente)}`);
   if (resumen.vacios.length) console.log(`::warning::sin guía hoy: ${resumen.vacios.join(', ')}`);
   if (con < total * 0.7) console.log(`::warning::solo ${con} de ${total} canales con guía`);
