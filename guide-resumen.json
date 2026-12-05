@@ -1,87 +1,90 @@
 {
- "generado": "2026-12-05T01:23:05.552Z",
- "gatotvOffset": null,
+ "generado": "2026-12-05T15:51:13.927Z",
+ "gatotvOffset": -5,
  "corrimientoGatotvMin": 0,
  "canales": {
   "a05m": {
    "id": "CanalRCN.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 35,
+   "programas": 26,
    "descartadas": [
-    "CanalRCN.co:19h"
+    "CanalRCN.co:24h",
+    "CanalRCN.co@gatotv:24h"
    ]
   },
   "a05n": {
    "id": "SenalColombia.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 95,
+   "programas": 72,
    "descartadas": [
-    "SenalColombia.co@mitv:19h"
+    "SenalColombia.co:24h"
    ]
   },
   "a05p": {
    "id": "Canal1.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 57,
+   "programas": 48,
    "descartadas": [
-    "Canal1.co@mitv:19h"
+    "Canal1.co@mitv:24h",
+    "Canal1.co:24h"
    ]
   },
   "a066": {
    "id": "DisneyJunior.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 106,
+   "programas": 86,
    "descartadas": [
-    "DisneyJunior.co@mitv:20h"
+    "DisneyJunior.co@mitv:24h",
+    "DisneyJunior.co:24h"
    ]
   },
   "a068": {
    "id": "CartoonNetwork.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 110,
+   "programas": 93,
    "descartadas": [
-    "CartoonNetwork.co@mitv:19h"
+    "CartoonNetwork.co@mitv:24h",
+    "CartoonNetwork.co:24h"
    ]
   },
   "a09u": {
    "id": "Cristovision.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 76,
-   "descartadas": [
-    "Cristovision.co:19h"
-   ]
+   "programas": 60,
+   "descartadas": []
   },
   "a0a6": {
    "id": "Zoom.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 89,
+   "programas": 73,
    "descartadas": [
-    "Zoom.co@mitv:19h"
+    "Zoom.co@mitv:24h",
+    "Zoom.co:24h"
    ]
   },
   "a0a8": {
    "id": "CaracolTV.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 35,
+   "programas": 28,
    "descartadas": [
-    "CaracolTV.co@mitv:20h"
+    "CaracolTV.co:24h"
    ]
   },
   "a0aq": {
    "id": "AMC.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 25,
+   "programas": 21,
    "descartadas": [
-    "AMC.co@mitv:20h",
+    "AMC.co@mitv:24h",
     "AMC.co@tcc:24h"
    ]
   },
@@ -89,178 +92,192 @@
    "id": "AnimalPlanet.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 60,
+   "programas": 49,
    "descartadas": [
-    "AnimalPlanet.co@mitv:20h"
+    "AnimalPlanet.co@mitv:24h",
+    "AnimalPlanetLatinAmerica.us:24h"
    ]
   },
   "a0as": {
    "id": "BabyTV.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 236,
-   "descartadas": []
+   "programas": 220,
+   "descartadas": [
+    "BabyTVLatinAmerica.us:24h"
+   ]
   },
   "a0at": {
    "id": "BethelTV.pe@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 62,
-   "descartadas": [
-    "BethelTV.pe@mitv:19h"
-   ]
+   "programas": 50,
+   "descartadas": []
   },
   "a0au": {
    "id": "Canal13.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 42,
+   "programas": 35,
    "descartadas": [
-    "Canal13.co@mitv:20h"
+    "Canal13.co:24h"
    ]
   },
   "a0aw": {
    "id": "CanalTRO.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 97,
+   "programas": 81,
    "descartadas": [
-    "CanalTRO.co@mitv:19h",
-    "CanalTRO.co:20h"
+    "CanalTRO.co:24h"
    ]
   },
   "a0ax": {
    "id": "Cartoonito.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 109,
+   "programas": 84,
    "descartadas": [
-    "Cartoonito.co@mitv:19h"
+    "Cartoonito.co@mitv:24h",
+    "Cartoonito.co:24h"
    ]
   },
   "a0ay": {
    "id": "Cinecanal.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 21,
+   "programas": 17,
    "descartadas": [
-    "Cinecanal.co@mitv:20h"
+    "Cinecanal.co@mitv:24h",
+    "Cinecanal.co:24h"
    ]
   },
   "a0az": {
    "id": "Cinemax.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 24,
+   "programas": 20,
    "descartadas": [
-    "Cinemax.co@mitv:20h"
+    "Cinemax.co@mitv:24h",
+    "Cinemax.co:24h"
    ]
   },
   "a0b0": {
    "id": "CityTV.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 43,
+   "programas": 35,
    "descartadas": [
-    "CityTV.co@mitv:19h"
+    "CityTV.co:24h"
    ]
   },
   "a0b1": {
    "id": "CNNenEspanol.us@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 62,
+   "programas": 53,
    "descartadas": [
-    "CNNenEspanol.us@mitv:19h"
+    "CNNenEspanol.us@mitv:24h",
+    "CNNenEspanol.us:24h"
    ]
   },
   "a0b2": {
    "id": "CNNInternational.us",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 30,
+   "programas": 49,
    "descartadas": []
   },
   "a0b5": {
    "id": "DiscoveryChannel.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 56,
+   "programas": 45,
    "descartadas": [
-    "DiscoveryChannel.co@mitv:20h"
+    "DiscoveryChannel.co@mitv:24h",
+    "DiscoveryChannel.co:24h"
    ]
   },
   "a0b6": {
    "id": "DiscoveryHomeHealth.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 38,
+   "programas": 30,
    "descartadas": [
-    "DiscoveryHomeHealth.co@mitv:20h"
+    "DiscoveryHomeHealth.co@mitv:24h",
+    "DiscoveryHomeHealth.co:24h"
    ]
   },
   "a0b7": {
    "id": "DiscoveryKids.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 129,
+   "programas": 99,
    "descartadas": [
-    "DiscoveryKids.co@mitv:20h"
+    "DiscoveryKids.co@mitv:24h",
+    "DiscoveryKids.co:24h"
    ]
   },
   "a0b9": {
    "id": "DiscoveryTurbo.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 63,
+   "programas": 50,
    "descartadas": [
-    "DiscoveryTurbo.co@mitv:20h"
+    "DiscoveryTurbo.co@mitv:24h",
+    "DiscoveryTurboLatinAmerica.us:24h"
    ]
   },
   "a0bb": {
    "id": "DWEspanol.de",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 58,
+   "programas": 92,
    "descartadas": []
   },
   "a0bc": {
    "id": "Enlace.cr@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 91,
+   "programas": 74,
    "descartadas": [
-    "Enlace.cr@mitv:19h"
+    "Enlace.cr:24h"
    ]
   },
   "a0bd": {
    "id": "ESPN2.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 37,
-   "descartadas": []
+   "programas": 30,
+   "descartadas": [
+    "ESPN2LatinAmerica.us:24h"
+   ]
   },
   "a0be": {
    "id": "ESPN3.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
-   "descartadas": []
+   "programas": 20,
+   "descartadas": [
+    "ESPN3.co:24h"
+   ]
   },
   "a0bg": {
    "id": "ESPN.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 24,
-   "descartadas": []
+   "programas": 20,
+   "descartadas": [
+    "ESPN.co:24h"
+   ]
   },
   "a0bi": {
    "id": "EWTN.us@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 90,
+   "programas": 70,
    "descartadas": [
-    "EWTN.us@mitv:19h"
+    "EWTN.us:24h"
    ]
   },
   "a0bk": {
@@ -268,80 +285,84 @@
    "origen": "hoy",
    "horas24": 24,
    "programas": 27,
-   "descartadas": []
+   "descartadas": [
+    "ESPN5.co:24h"
+   ]
   },
   "a0bm": {
    "id": "FX.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
+   "programas": 22,
    "descartadas": [
-    "FX.co@mitv:21h"
+    "FX.co@mitv:24h",
+    "FX.co:24h"
    ]
   },
   "a0bo": {
    "id": "History2.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 55,
+   "programas": 43,
    "descartadas": [
-    "History2.co@mitv:20h",
-    "History2.co:21h"
+    "History2.co@mitv:24h",
+    "History2.co:24h"
    ]
   },
   "a0bp": {
    "id": "History.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 60,
+   "programas": 51,
    "descartadas": [
-    "History.co@mitv:20h",
-    "HistoryLatinAmerica.us:21h"
+    "History.co@mitv:24h",
+    "HistoryLatinAmerica.us:24h"
    ]
   },
   "a0br": {
    "id": "InvestigationDiscovery.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 57,
+   "programas": 47,
    "descartadas": [
-    "InvestigationDiscovery.co@mitv:20h"
+    "InvestigationDiscovery.co@mitv:24h",
+    "InvestigationDiscovery.co:24h"
    ]
   },
   "a0bs": {
-   "id": "LasEstrellas.co@mitv",
+   "id": "LasEstrellas.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 32,
+   "programas": 34,
    "descartadas": [
-    "LasEstrellas.co@mitv:19h"
+    "LasEstrellas.co@mitv:24h"
    ]
   },
   "a0bv": {
    "id": "MTV.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 84,
+   "programas": 67,
    "descartadas": [
-    "MTV.co@mitv:19h"
+    "MTV.co@mitv:24h",
+    "MTV.co:24h"
    ]
   },
   "a0bw": {
    "id": "NationalGeographic.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 52,
+   "programas": 42,
    "descartadas": [
-    "NationalGeographic.co@mitv:20h"
+    "NationalGeographic.co@mitv:24h"
    ]
   },
   "a0c1": {
    "id": "RT.ru@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 102,
+   "programas": 80,
    "descartadas": [
-    "RT.ru@mitv:19h",
     "RT.ru@tcc:24h"
    ]
   },
@@ -349,170 +370,163 @@
    "id": "SonyChannel.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 38,
+   "programas": 29,
    "descartadas": [
-    "SonyChannel.co@movistar:24h"
+    "SonyChannelAndes.us:24h"
    ]
   },
   "a0c3": {
    "id": "Space.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 28,
+   "programas": 24,
    "descartadas": [
-    "Space.co@mitv:20h"
+    "Space.co@mitv:24h",
+    "Space.co:24h"
    ]
   },
   "a0c4": {
    "id": "StarChannel.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 30,
+   "programas": 21,
    "descartadas": [
-    "StarChannel.co@movistar:23h",
-    "StarChannel.co@mitv:20h"
+    "StarChannel.co@mitv:24h"
    ]
   },
   "a0c5": {
    "id": "TCM.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 32,
+   "programas": 25,
    "descartadas": [
-    "TCM.co@mitv:21h"
+    "TCMLatinAmerica.us:24h"
    ]
   },
   "a0c6": {
    "id": "Teleantioquia.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 71,
+   "programas": 59,
    "descartadas": [
-    "Teleantioquia.co@mitv:19h"
+    "Teleantioquia.co@mitv:24h",
+    "Teleantioquia.co:24h"
    ]
   },
   "a0c7": {
    "id": "Telecafe.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 75,
+   "programas": 59,
    "descartadas": [
-    "Telecafe.co@mitv:19h"
+    "Telecafe.co@mitv:24h",
+    "Telecafe.co:24h"
    ]
   },
   "a0c8": {
-   "id": "Tlnovelas.co@mitv",
+   "id": "Tlnovelas.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
+   "programas": 17,
    "descartadas": [
-    "Tlnovelas.co@mitv:19h"
+    "Tlnovelas.co@mitv:22h"
    ]
   },
   "a0c9": {
    "id": "TLC.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 59,
+   "programas": 48,
    "descartadas": [
-    "TLC.co@mitv:20h"
+    "TLC.co@mitv:24h",
+    "TLCLatinAmerica.us:24h"
    ]
   },
   "a0ca": {
    "id": "TNT.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
+   "programas": 22,
    "descartadas": [
-    "TNT.co@mitv:20h"
+    "TNT.co@mitv:24h"
    ]
   },
   "a0cb": {
    "id": "TNTNovelas.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 56,
-   "descartadas": []
-  },
-  "a0cc": {
-   "id": "TNTSeries.co@mitv",
-   "origen": "anterior",
-   "horas24": 5.1,
-   "programas": 7,
-   "descartadas": []
+   "programas": 45,
+   "descartadas": [
+    "TNTNovelas.co:24h"
+   ]
   },
   "a0cd": {
    "id": "Tooncast.us@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 127,
+   "programas": 105,
    "descartadas": [
-    "Tooncast.us@mitv:19h"
+    "Tooncast.us:24h"
    ]
   },
   "a0cf": {
    "id": "WarnerChannel.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 54,
+   "programas": 41,
    "descartadas": [
-    "WarnerChannel.co@mitv:20h"
+    "WarnerChannel.co@mitv:24h",
+    "WarnerChannel.us:24h"
    ]
   },
   "a0cg": {
    "id": "CanalCapital.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 51,
+   "programas": 46,
    "descartadas": [
-    "CanalCapital.co:20h"
+    "CanalCapital.co@gatotv:24h"
    ]
   },
   "a0dg": {
    "id": "TVAgro.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 106,
-   "descartadas": [
-    "TVAgro.co@mitv:19h"
-   ]
+   "programas": 87,
+   "descartadas": []
   },
   "a0dh": {
    "id": "RumbaTV.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 27,
-   "descartadas": [
-    "RumbaTV.co:19h"
-   ]
+   "programas": 23,
+   "descartadas": []
   },
   "a0di": {
    "id": "TeleNostalgia.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 27,
+   "programas": 26,
    "descartadas": [
-    "TeleNostalgia.co@mitv:20h"
+    "TeleNostalgia.co:24h"
    ]
   },
   "a0dr": {
    "id": "ComedyCentral.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 121,
+   "programas": 96,
    "descartadas": [
-    "ComedyCentral.co@mitv:19h",
-    "ComedyCentral.co:20h"
+    "ComedyCentral.co@mitv:24h",
+    "ComedyCentral.co:24h"
    ]
   },
   "a0ds": {
    "id": "TeleAmiga.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 84,
-   "descartadas": [
-    "TeleAmiga.co@mitv:19h"
-   ]
+   "programas": 65,
+   "descartadas": []
   },
   "a0dw": {
    "id": "CGTNEspanol.cn@tcc",
@@ -525,104 +539,107 @@
    "id": "WinSports.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 34,
+   "programas": 24,
    "descartadas": [
-    "WinSports.co@movistar:23h"
+    "WinSports.co:24h"
    ]
   },
   "a0e4": {
    "id": "DePelicula.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 16,
+   "programas": 24,
    "descartadas": []
   },
   "a0fz": {
    "id": "Golden.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
+   "programas": 21,
    "descartadas": [
-    "Golden.co@mitv:20h"
+    "Golden.co@mitv:24h",
+    "Golden.co:24h"
    ]
   },
   "a0g0": {
    "id": "GoldenEdge.mx@gatotv",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 14,
+   "programas": 23,
    "descartadas": []
   },
   "a0g7": {
    "id": "ESPN4.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 34,
-   "descartadas": []
+   "programas": 27,
+   "descartadas": [
+    "ESPN4.co:24h"
+   ]
   },
   "a0gm": {
    "id": "CanalCongreso.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 40,
-   "descartadas": []
+   "programas": 35,
+   "descartadas": [
+    "CanalCongreso.co:24h"
+   ]
   },
   "a0gn": {
    "id": "Teleislas.co",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 74,
-   "descartadas": [
-    "Teleislas.co:21h"
-   ]
+   "programas": 61,
+   "descartadas": []
   },
   "a0gs": {
    "id": "DHE.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
+   "programas": 21,
    "descartadas": [
-    "DHE.co@mitv:20h",
-    "DHE.us:21h"
+    "DHE.co@mitv:24h",
+    "DHE.us:24h"
    ]
   },
   "b002": {
    "id": "Univision.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 56,
+   "programas": 43,
    "descartadas": [
-    "Univision.co@mitv:19h"
+    "Univision.co:24h"
    ]
   },
   "b004": {
    "id": "AztecaCorazon.mx@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 34,
+   "programas": 25,
    "descartadas": [
-    "AztecaCorazon.mx@mitv:19h"
+    "AztecaCorazon.mx:24h"
    ]
   },
   "b006": {
    "id": "Telehit.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 35,
+   "programas": 54,
    "descartadas": []
   },
   "b007": {
    "id": "TelehitMusica.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 33,
+   "programas": 51,
    "descartadas": []
   },
   "b008": {
    "id": "Bandamax.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 31,
+   "programas": 51,
    "descartadas": []
   },
   "b015": {
@@ -634,153 +651,162 @@
   },
   "b016": {
    "id": "USANetwork.co",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 10,
+   "programas": 12,
    "descartadas": []
   },
   "b017": {
    "id": "StudioUniversal.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 32,
+   "programas": 27,
    "descartadas": [
-    "StudioUniversal.co@mitv:20h"
+    "StudioUniversal.co@mitv:24h",
+    "StudioUniversal.us:24h"
    ]
   },
   "b018": {
    "id": "Lifetime.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 37,
+   "programas": 31,
    "descartadas": [
-    "Lifetime.co@mitv:20h"
+    "Lifetime.co:24h"
    ]
   },
   "b019": {
    "id": "DistritoComedia.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 19,
+   "programas": 27,
    "descartadas": []
   },
   "b020": {
    "id": "bitMe.mx",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 19,
+   "programas": 25,
    "descartadas": []
   },
   "b022": {
    "id": "ESPN6.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 26,
-   "descartadas": []
+   "programas": 22,
+   "descartadas": [
+    "ESPN6.co:24h"
+   ]
   },
   "b023": {
    "id": "ESPN7.co@movistar",
-   "origen": "hoy",
+   "origen": "anterior",
    "horas24": 24,
-   "programas": 12,
-   "descartadas": [
-    "ESPN7.co@movistar:23h"
-   ]
+   "programas": 3,
+   "descartadas": []
   },
   "b024": {
    "id": "SonyMovies.co",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 18,
+   "programas": 27,
    "descartadas": []
   },
   "b026": {
    "id": "EuropaEuropa.ar",
-   "origen": "anterior",
+   "origen": "hoy",
    "horas24": 24,
-   "programas": 15,
+   "programas": 22,
    "descartadas": []
   },
   "b027": {
-   "id": "FilmArts.ar@mitv",
+   "id": "FilmArts.ar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 36,
+   "programas": 27,
    "descartadas": [
-    "FilmArts.ar@mitv:19h"
+    "FilmArts.ar@mitv:24h"
    ]
   },
   "b100": {
    "id": "CanalInstitucional.co@mitv",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 92,
+   "programas": 73,
    "descartadas": [
-    "CanalInstitucional.co@mitv:20h"
+    "CanalInstitucional.co:24h"
    ]
   },
   "b101": {
    "id": "Telemundo.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 44,
-   "descartadas": []
+   "programas": 35,
+   "descartadas": [
+    "Telemundo.co:24h"
+   ]
   },
   "b102": {
    "id": "AdultSwim.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 113,
+   "programas": 88,
    "descartadas": []
   },
   "b103": {
    "id": "AXN.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 52,
+   "programas": 42,
    "descartadas": [
-    "AXN.co@mitv:20h"
+    "AXN.co@mitv:24h",
+    "AXN.co:24h"
    ]
   },
   "b104": {
    "id": "UniversalTV.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 58,
+   "programas": 47,
    "descartadas": [
-    "UniversalTV.co@mitv:20h"
+    "UniversalTV.co@mitv:24h",
+    "UniversalTV.us:24h"
    ]
   },
   "b105": {
    "id": "EEntertainment.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 56,
-   "descartadas": []
+   "programas": 47,
+   "descartadas": [
+    "EEntertainment.co:24h"
+   ]
   },
   "b106": {
    "id": "AE.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 46,
+   "programas": 35,
    "descartadas": [
-    "AE.co@mitv:20h"
+    "AE.co@mitv:24h",
+    "AE.co:24h"
    ]
   },
   "b107": {
    "id": "DisneyChannel.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 96,
+   "programas": 74,
    "descartadas": [
-    "DisneyChannel.co@mitv:20h"
+    "DisneyChannel.co@mitv:24h",
+    "DisneyChannel.co:24h"
    ]
   },
   "b108": {
    "id": "HGTV.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 86,
+   "programas": 68,
    "descartadas": [
     "HGTV.co@tcc:24h"
    ]
@@ -789,7 +815,7 @@
    "id": "FoodNetwork.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 79,
+   "programas": 64,
    "descartadas": [
     "FoodNetwork.co@tcc:24h"
    ]
@@ -798,63 +824,24 @@
    "id": "ElGourmet.co@movistar",
    "origen": "hoy",
    "horas24": 24,
-   "programas": 89,
+   "programas": 72,
    "descartadas": [
-    "ElGourmet.co@mitv:19h"
+    "ElGourmet.co@mitv:24h",
+    "ElGourmet.ar:24h"
    ]
   }
  },
  "porFuente": {
   "epgshare01.online": 54,
-  "mi.tv": 25,
-  "gatotv.com": 13,
+  "mi.tv": 21,
+  "gatotv.com": 16,
   "programacion.tcc.com.uy": 2
  },
  "arrastrados": [
-  "a0b2",
-  "a0bb",
-  "a0cc",
-  "a0e4",
-  "a0g0",
-  "b006",
-  "b007",
-  "b008",
-  "b016",
-  "b019",
-  "b020",
-  "b024",
-  "b026"
+  "b023"
  ],
- "rellenados": [
-  "a05n",
-  "a09u",
-  "a0a8",
-  "a0at",
-  "a0au",
-  "a0aw",
-  "a0b0",
-  "a0bc",
-  "a0bi",
-  "a0bs",
-  "a0c1",
-  "a0c2",
-  "a0c4",
-  "a0c5",
-  "a0c8",
-  "a0cd",
-  "a0cg",
-  "a0dg",
-  "a0dh",
-  "a0di",
-  "a0ds",
-  "a0dx",
-  "a0gn",
-  "b002",
-  "b004",
-  "b018",
-  "b023",
-  "b027",
-  "b100"
- ],
- "vacios": []
+ "rellenados": [],
+ "vacios": [
+  "a0cc"
+ ]
 }
